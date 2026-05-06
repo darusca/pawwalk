@@ -5,7 +5,13 @@
     "paths": {
       "@/*": ["./src/*"]
     },
-    "types": ["jest"] // <--- Add this line here
+    "types": ["jest"],
+    "jsx": "react",
+    "module": "node16",
+    "target": "esnext",
+    "moduleResolution": "node16",
+    "allowJs": true,
+    "esModuleInterop": true
   },
   "include": [
     "**/*.ts",
