@@ -133,6 +133,7 @@ export default function RegisterScreen() {
             onPress={handleRegister}
             disabled={isLoading}
             activeOpacity={0.85}
+            accessibilityRole="button"
           >
             {isLoading ? (
               <ActivityIndicator color="#fff" />

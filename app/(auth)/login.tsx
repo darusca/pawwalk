@@ -104,6 +104,7 @@ export default function LoginScreen() {
             onPress={handleLogin}
             disabled={isLoading}
             activeOpacity={0.85}
+            accessibilityRole="button"
           >
             {isLoading ? (
               <ActivityIndicator color="#fff" />

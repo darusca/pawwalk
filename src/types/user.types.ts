@@ -31,6 +31,7 @@ export interface Dog {
   weight: number;
   notes?: string;
   imageUrl?: string;
+  createdAt: string;
 }
 
 export interface Coordinates {
