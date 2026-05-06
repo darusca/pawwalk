@@ -2,6 +2,7 @@
   "name": "pawwalk",
   "version": "1.0.0",
   "main": "expo-router/entry",
+  "type": "module",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,6 +10,7 @@
     "web": "expo start --web",
     "lint": "eslint . --ext .ts,.tsx",
     "type-check": "tsc --noEmit",
+    "lint:fix": "eslint --fix .",
     "format": "prettier --write \"src/**/*.{ts,tsx}\"",
     "test": "jest",
     "prepare": "husky install"
@@ -40,13 +42,17 @@
     "zustand": "^5.0.12"
   },
   "devDependencies": {
+    "@eslint/js": "^9.7",
     "@types/react": "~19.1.0",
     "@types/react-native": "^0.72.8",
-    "eslint": "^10.3.0",
+    "eslint": "9.7",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "husky": "^9.1.7",
     "lint-staged": "^16.4.0",
     "prettier": "^3.8.3",
-    "typescript": "~5.9.2"
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.59.2"
   },
   "private": true
 }

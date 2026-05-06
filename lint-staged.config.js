@@ -1,3 +1,3 @@
-module.exports = {
-  '*.{ts,tsx}': ['eslint --fix', 'prettier --write'],
+export default {
+  "*.{ts,tsx}": ["npm run format"]
 };
