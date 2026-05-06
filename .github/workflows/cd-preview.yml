@@ -24,7 +24,7 @@ jobs:
       - name: Run Tests
         run: npm test -- --watchAll=false
 
-  # STEP 2: Build the APK only if tests pass
+  # STEP 2: Build the APK only if tests green
   eas-preview:
     name: EAS Preview Build
     needs: test 
