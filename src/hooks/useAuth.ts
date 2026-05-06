@@ -26,8 +26,13 @@ export function useAuth() {
   }, []);
 
   const logout = useCallback(async () => {
-    await authService.logout();
-    clearUser();
+    try {
+      await authService.logout();
+    } catch (err) {
+      console.error('Logout failed', err);
+    } finally {
+      clearUser();
+    }
   }, []);
 
   return { user, isLoading, login, register, logout };
