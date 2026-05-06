@@ -1,0 +1,35 @@
+name: Production Build & Submit
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+jobs:
+  eas-production:
+    name: EAS Production Build & Submit
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - run: npm ci
+
+      - uses: expo/expo-github-action@v8
+        with:
+          expo-version: latest
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Build production
+        run: eas build --profile production --platform all --non-interactive
+
+      - name: Submit to stores
+        run: eas submit --profile production --platform all --non-interactive
+        env:
+          EXPO_APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}

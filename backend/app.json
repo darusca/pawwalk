@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "extra": {
+      "STRIPE_PUBLISHABLE_KEY": "pk_test_...",
+      "API_URL": "https://api.pawwalk.com",
+      "WS_URL": "wss://ws.pawwalk.com",
+      "eas": { "projectId": "YOUR_EAS_PROJECT_ID" }
+    }
+  }
+}
